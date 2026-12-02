@@ -1,11 +1,11 @@
 {
-  "name": "nepali-bs-datepicker",
+  "name": "nepali-bikram-sambat-datepicker",
   "version": "1.0.0",
   "description": "Bikram Sambat (BS / Nepali / Vikram Samvat) date picker for React with year and month dropdowns, free typing in many formats, English or Nepali UI. Value is a plain AD YYYY-MM-DD string.",
   "author": "Subarna Lohani",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/isubarnaL/nepali-bs-datepicker.git"
+    "url": "git+https://github.com/isubarnaL/nepali-bikram-sambat-datepicker.git"
   },
   "keywords": ["nepali", "nepali-date", "nepali-calendar", "nepali-datepicker", "bikram-sambat", "vikram-samvat", "bs", "bs-date", "ad-to-bs", "datepicker", "date-picker", "calendar", "react", "react-component", "typescript", "nepal"],
   "license": "MIT",

@@ -1,4 +1,4 @@
-# nepali-bs-datepicker
+# nepali-bikram-sambat-datepicker
 
 React date picker for the **Bikram Sambat (BS / Nepali / Vikram Samvat)** calendar, plus BS <-> AD helper functions. TypeScript types included.
 
@@ -7,13 +7,13 @@ React date picker for the **Bikram Sambat (BS / Nepali / Vikram Samvat)** calend
 ## Quick start
 
 ```bash
-npm install nepali-bs-datepicker
+npm install nepali-bikram-sambat-datepicker
 ```
 
 ```tsx
 import { useState } from 'react';
-import { BsDatePicker } from 'nepali-bs-datepicker';
-import 'nepali-bs-datepicker/styles.css'; // required, the component is unstyled without it
+import { BsDatePicker } from 'nepali-bikram-sambat-datepicker';
+import 'nepali-bikram-sambat-datepicker/styles.css'; // required, the component is unstyled without it
 
 export function Example() {
   const [date, setDate] = useState(''); // AD 'YYYY-MM-DD', or '' for no date
@@ -27,7 +27,7 @@ export function Example() {
 - `onChange('')` is called when the user clears the field.
 - BS **months are 0-indexed** in all helpers (Baisakh = 0, Chaitra = 11). Dates and years are normal numbers.
 - Supported BS years: **1975-2099**.
-- Import `nepali-bs-datepicker/styles.css` once.
+- Import `nepali-bikram-sambat-datepicker/styles.css` once.
 - Client component (`'use client'` is included), safe in Next.js app router. Needs React 17+.
 - The user can pick from a calendar (with year and month dropdowns) or **type** the date, see "What users can type".
 - Works inside `<dialog>` modals and scrolling panels (the calendar is portaled).
@@ -35,7 +35,7 @@ export function Example() {
 ## Component
 
 ```ts
-import { BsDatePicker, type BsDatePickerProps, type BsDateFormat } from 'nepali-bs-datepicker';
+import { BsDatePicker, type BsDatePickerProps, type BsDateFormat } from 'nepali-bikram-sambat-datepicker';
 ```
 
 | Prop | Type | Default | Notes |
@@ -77,7 +77,7 @@ In a form with a label:
 Show a stored AD date as BS text (no component needed):
 
 ```ts
-import { formatBs } from 'nepali-bs-datepicker';
+import { formatBs } from 'nepali-bikram-sambat-datepicker';
 formatBs('2026-12-01');              // BS date text, e.g. '16 Mangsir 2083'
 formatBs('2026-12-01', 'ne');        // Nepali script
 formatBs('2026-12-01', 'en', 'YYYY-MM-DD');
@@ -120,7 +120,7 @@ All pure, no React needed. Months are 0-indexed.
 import {
   adToBs, bsToAd, todayBs, formatBs, formatBsParts, parseBsDate,
   daysInBsMonth, bsMonthRange, bsMonthName, isValidBs, BS_MIN_YEAR, BS_MAX_YEAR,
-} from 'nepali-bs-datepicker';
+} from 'nepali-bikram-sambat-datepicker';
 ```
 
 | Function | Returns |
@@ -139,7 +139,7 @@ import {
 ## Common mistakes
 
 - Passing a BS date string like `'2083-09-15'` as `value` (it must be AD).
-- Forgetting `import 'nepali-bs-datepicker/styles.css'`.
+- Forgetting `import 'nepali-bikram-sambat-datepicker/styles.css'`.
 - Using 1-indexed months with the helpers (`bsToAd(2083, 9, 15)` is Magh 15, not Poush).
 - Expecting a `Date` object: the value is always a string.
 
