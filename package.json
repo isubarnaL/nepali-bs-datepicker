@@ -1,0 +1,43 @@
+{
+  "name": "nepali-bs-datepicker",
+  "version": "1.0.0",
+  "description": "Bikram Sambat (BS / Nepali / Vikram Samvat) date picker for React with year and month dropdowns, free typing in many formats, English or Nepali UI. Value is a plain AD YYYY-MM-DD string.",
+  "author": "isubarna1",
+  "repository": "",
+  "keywords": ["nepali", "nepali-date", "nepali-calendar", "nepali-datepicker", "bikram-sambat", "vikram-samvat", "bs", "bs-date", "ad-to-bs", "datepicker", "date-picker", "calendar", "react", "react-component", "typescript", "nepal"],
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": ["**/*.css"],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./styles.css": "./dist/index.css"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "dependencies": {
+    "nepali-date-converter": "^3.0.0"
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0"
+  }
+}
